@@ -27,7 +27,7 @@ In my free time, I love to explore new technologies and techniques, experiment w
 <br/> <br/>
 <b>Since 2021, according to <a href="https://committers.top/norway_private">https://committers.top/norway_private</a> I have been the most active developer in Norway on Github!</b>
 <br/> <br/>
-Right now my primary focus is on experimenting with OpenAI's GPT-6-astra, Kimi K3 and Anthropic's Claude Opus 5.5 as well as other new AI models and finding out how to best utilize it for web development, coding assistance, vector databases, RAG, Langchain, embeddings, online research, implementing it with AI-based online applications, such as https://github.com/w3bdesign/spotify-import and a lot more (most are in private repos)!
+Right now my primary focus is on experimenting with GPT-6.2 Astra, Claude Fable 5.2 and Claude Opus 5.5 as well as other new AI models and finding out how to best utilize it for web development, coding assistance, vector databases, RAG, Langchain, embeddings, online research, implementing it with AI-based online applications, such as https://github.com/w3bdesign/spotify-import and a lot more (most are in private repos)!
 
 You can check out some of my recent work on this Github profile.
 </span>
@@ -52,11 +52,6 @@ You can check out some of my recent work on this Github profile.
 </a>
  </p>
  <hr />
-<h2 align="center"> 🏆 My activity rank in Norway on Github</h2>
-<p align="center">
-<a href="https://committers.top/norway"><img src="https://user-badge.committers.top/norway_private/w3bdesign.svg" alt="Github commit activity rank"></a>
-</p>
-<hr/>
  <h2 align="center">📈 Github Stats</h2> 
  <p align="center">
  <img src="https://github.com/w3bdesign/github-stats/blob/generated/overview.svg" alt="Overview" />
