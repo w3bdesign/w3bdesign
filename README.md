@@ -8,7 +8,7 @@
 | :---: | :---------------: | :-----------------------: |
 |  👑   |  Universal Rank   |    Top 0.5% on GitHub     |
 |  ⚡️   |  Longest Streak   | 354 Days (Jan 1 – Dec 20) |
-|  🏆   |   Total Commits   |   41 236 (116.5 a day)    |
+|  🏆   |   Total Commits   |          41 236           |
 |  📅   | Most Active Month |  October (4 537 commits)  |
 |  📊   |  Most Active Day  | Saturday (6 389 commits)  |
 |  ⭐   |    Total Stars    |           1 117           |
