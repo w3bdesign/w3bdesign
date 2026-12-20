@@ -1,19 +1,19 @@
 <h1 align="center"><img src="https://github.com/w3bdesign/w3bdesign/blob/master/svg/header.svg" alt="Header image" /></h1>
 
-<h2 align="center">🎯 <a href="https://git-wrapped.com/profiles/W3bdesign">Github 2025 Year in Code</a></h2>
+<h2 align="center">🎯 <a href="https://git-wrapped.com/profiles/W3bdesign">Github 2026 Year in Code</a></h2>
 
 <div align="center">
 
-| Emoji |      Metric       |       Value        |
-| :---: | :---------------: | :----------------: |
-|  👑   |  Universal Rank   | Top 0.5% on GitHub |
-|  ⚡️   |  Longest Streak   |      365 Days      |
-|  🏆   |   Total Commits   |       22 772       |
-|  📅   | Most Active Month |     September      |
-|  📊   |  Most Active Day  |      Thursday      |
-|  ⭐   |    Total Stars    |       1 131        |
-|  🚀   |   Top Language    |     TypeScript     |
-|  🪐   |    Power Level    |      God Mode      |
+| Emoji |      Metric       |           Value           |
+| :---: | :---------------: | :-----------------------: |
+|  👑   |  Universal Rank   |    Top 0.5% on GitHub     |
+|  ⚡️   |  Longest Streak   | 354 Days (Jan 1 – Dec 20) |
+|  🏆   |   Total Commits   |   41 236 (116.5 a day)    |
+|  📅   | Most Active Month |  October (4 537 commits)  |
+|  📊   |  Most Active Day  | Saturday (6 389 commits)  |
+|  ⭐   |    Total Stars    |           1 117           |
+|  🚀   |   Top Language    |        TypeScript         |
+|  🪐   |    Power Level    |         God Mode          |
 
 </div>
 
