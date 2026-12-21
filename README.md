@@ -1,4 +1,10 @@
-<h1 align="center"><img src="https://github.com/w3bdesign/w3bdesign/blob/master/svg/header.svg" alt="Header image" /></h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="svg/glow-ring-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="svg/glow-ring-light.svg" />
+    <img src="svg/glow-ring-dark.svg" alt="Daniel Fjeldstad, senior developer" width="100%" />
+  </picture>
+</h1>
 
 <h2 align="center">🎯 <a href="https://git-wrapped.com/profiles/W3bdesign">Github 2026 Year in Code</a></h2>
 
