@@ -1,8 +1,8 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="svg/glow-ring-dark.webp?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="svg/glow-ring-light.webp?v=2" />
-    <img src="svg/glow-ring-dark.webp?v=2" alt="Daniel Fjeldstad, senior developer" width="680" />
+    <source media="(prefers-color-scheme: dark)" srcset="svg/glow-ring-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="svg/glow-ring-light.svg" />
+    <img src="svg/glow-ring-dark.svg" alt="Daniel Fjeldstad, senior developer" width="100%" />
   </picture>
 </h1>
 
