@@ -1,5 +1,7 @@
 <h1 align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 899px) and (prefers-color-scheme: dark)" srcset="svg/glow-ring-mobile-dark.webp" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light), (min-width: 768px) and (max-width: 899px) and (prefers-color-scheme: light)" srcset="svg/glow-ring-mobile-light.webp" />
     <source media="(prefers-color-scheme: dark)" srcset="svg/glow-ring-dark.webp" />
     <source media="(prefers-color-scheme: light)" srcset="svg/glow-ring-light.webp" />
     <img src="svg/glow-ring-dark.webp" alt="Daniel Fjeldstad, senior developer" width="100%" />
