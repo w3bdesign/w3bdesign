@@ -35,7 +35,7 @@ In my free time, I love to explore new technologies and techniques, experiment w
 <br/> <br/>
 <b>I have been the most active developer in Norway on Github since 2021!</b>
 <br/> <br/>
-Right now my primary focus is on experimenting with GPT-6.2 Astra, Claude Fable 5.2 and Claude Opus 5.5 as well as other new AI models and finding out how to best utilize it for web development, coding assistance, vector databases, RAG, Langchain, embeddings, online research, implementing it with AI-based online applications, such as https://github.com/w3bdesign/spotify-import and a lot more (most are in private repos)!
+Right now my primary focus is on experimenting with GPT-6.3 Astra, Claude Fable 5.2 and Claude Opus 5.6 as well as other new AI models and finding out how to best utilize it for web development, coding assistance, vector databases, RAG, Langchain, embeddings, online research, implementing it with AI-based online applications, such as https://github.com/w3bdesign/spotify-import and a lot more (most are in private repos)!
 
 You can check out some of my recent work on this Github profile.
 </span>
