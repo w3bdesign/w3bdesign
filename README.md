@@ -15,7 +15,7 @@
 | Emoji |      Metric       |           Value           |
 | :---: | :---------------: | :-----------------------: |
 |  👑   |  Universal Rank   |    Top 0.5% on GitHub     |
-|  ⚡️   |  Longest Streak   |  363 days (Jan 1 – Dec 29) |
+|  ⚡️   |  Longest Streak   |  365 days (Jan 1 – Dec 31) |
 |  🏆   |   Total Commits   |          41 236           |
 |  📅   | Most Active Month |  October (4 537 commits)  |
 |  📊   |  Most Active Day  | Saturday (6 389 commits)  |
